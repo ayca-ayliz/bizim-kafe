@@ -1,0 +1,86 @@
+<html>
+	<head>
+		<title> Bizim Kafe'ye Hoşgeldiniz... </title>
+		<meta charset="UTF-8">
+		<!-- <link rel="stylesheet" href=""> css linki verilecek -->
+		<!-- Link vermeden önce sayfa içerisinde deneme yapabilmek için bu kısıma style etiketi ekliyorum --> 
+		<style>
+		
+		body {
+		margin: 0; 								/* Sayfa kenarlarındaki varsayılan boşlukları sıfırlaması için kullandım */
+		}
+		
+		.arkaplan-gorsel {
+			background-image:
+			url("C:/Users/Casper/OneDrive/Desktop/head.png");
+			background-size: 100%;				/* orjinal boyutu küçük kalırsa diye bu kodu ekledim */	
+			background-position: center;	
+			width: 100%;						/* görsel genişliği, sayfanın tüm genişliği kadar olsun dedim */
+			height: 600px;	
+		}
+		/*--------------------------------------*/
+		/*------------ ÜST-BAR-KISMI -----------*/
+		.ust-bar {
+			background-color: #F4AE52;
+			border-radius: 0 0 15px 15px;		/* yuvarlatılmış sağ ve sol alt kenarlar */
+			border-bottom: 2px solid #2A1A0E;	/* alttaki çizgi kalınlığı ve rengi belirledim */
+			padding: 30px 100px; 				/* içeriden verilen "dikey","yatay" boşluk değeri*/
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			color: white;
+		}
+		/*--------------------------------------*/
+		/*------- menü buton özellikleri -------*/
+		.menu a {
+			color: #000000;
+			text-decoration: none;
+			margin-left: 35px;
+			font-weight: bold;
+		}
+
+
+		
+		</style>
+	</head>
+	
+	<body bgcolor="F2EFE7">
+	<!-- =============== ÜST-BAR-KISMI (header) ===============-->
+		<header class="arkaplan-gorsel">
+			<nav class="ust-bar">
+				<div class="logo">Logo (şimdilik yok)</div>
+				<div class="menu">
+					<a href="#">Ana Sayfa</a>
+					<a href="#">Menü</a>
+					<a href="#">Kitaplık</a>
+					<a href="#">Rezervasyon</a>
+				</div>
+				<!-- buraya bir burger menü düşünüyorum -->
+			</nav>
+		</header>
+
+	</body>
+
+
+</html>
+<!-- =============== NOTLAR ===============-->
+
+<!-- header zaten başlık, görünür alan demek. 
+header body içinde head dışında yer alır.
+Sayfanın görünür üst alanını:
+Logo, menü başlıkları içeren her şeyi header etiketi içerisinde saklayacağım
+Birden fazla bileşen yan yana dursun istediğim için bu özelliği css ile vereceğim.
+baktım üst-bar ile görseli istediğim gibi veremiyorum.
+Görsel için kullandığım img etiketinden vazgeçip
+css ile bir div içerisinde göstermeye karar verdim. Gayet başarılı oldu.
+
+renk seçmek için renk çemberine gerek kalmadı.
+Color Hunt diye bir site keşfettim.
+Renkler: (daha sıcak tonlar seçtim.)
+2A1A0E
+D4621A
+F4AE52
+FEF3E2
+
+şu flex olayını bir tekrar edeceğim. Araştırınca başka şekillerde de kullanmayı planlıyorum
+-->
