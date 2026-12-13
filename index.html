@@ -2,63 +2,145 @@
 	<head>
 		<title> Bizim Kafe'ye Hoşgeldiniz... </title>
 		<meta charset="UTF-8">
-		<!-- <link rel="stylesheet" href=""> css linki verilecek -->
-		<!-- Link vermeden önce sayfa içerisinde deneme yapabilmek için bu kısıma style etiketi ekliyorum --> 
-		<style>
-		
-		body {
-		margin: 0; 								/* Sayfa kenarlarındaki varsayılan boşlukları sıfırlaması için kullandım */
-		}
-		
-		.arkaplan-gorsel {
-			background-image:
-			url("C:/Users/Casper/OneDrive/Desktop/head.png");
-			background-size: 100%;				/* orjinal boyutu küçük kalırsa diye bu kodu ekledim */	
-			background-position: center;	
-			width: 100%;						/* görsel genişliği, sayfanın tüm genişliği kadar olsun dedim */
-			height: 600px;	
-		}
-		/*--------------------------------------*/
-		/*------------ ÜST-BAR-KISMI -----------*/
-		.ust-bar {
-			background-color: #F4AE52;
-			border-radius: 0 0 15px 15px;		/* yuvarlatılmış sağ ve sol alt kenarlar */
-			border-bottom: 2px solid #2A1A0E;	/* alttaki çizgi kalınlığı ve rengi belirledim */
-			padding: 30px 100px; 				/* içeriden verilen "dikey","yatay" boşluk değeri*/
-			display: flex;
-			justify-content: space-between;
-			align-items: center;
-			color: white;
-		}
-		/*--------------------------------------*/
-		/*------- menü buton özellikleri -------*/
-		.menu a {
-			color: #000000;
-			text-decoration: none;
-			margin-left: 35px;
-			font-weight: bold;
-		}
-
-
-		
-		</style>
+		<link rel="stylesheet" href="C:\Users\Casper\Desktop\webT-proje\cssler.css">
 	</head>
 	
-	<body bgcolor="F2EFE7">
+	<body bgcolor="#DFD7BF">
 	<!-- =============== ÜST-BAR-KISMI (header) ===============-->
 		<header class="arkaplan-gorsel">
 			<nav class="ust-bar">
-				<div class="logo">Logo (şimdilik yok)</div>
-				<div class="menu">
-					<a href="#">Ana Sayfa</a>
-					<a href="#">Menü</a>
-					<a href="#">Kitaplık</a>
-					<a href="#">Rezervasyon</a>
+			
+				<!-- LOGO -->
+				
+				<div class="logo-grup">
+				
+					<div class="logo-ikon">
+						<img src="C:\Users\Casper\Desktop\webT-proje\pictures\logo-bk.png" width="60" height="70">
+					</div>
+					
+					<div class="logo-yazi">
+						<h1 class="Yeseva_One"> Bizim KAFE </h1>
+					</div>
+					
 				</div>
-				<!-- buraya bir burger menü düşünüyorum -->
+				
+				<!-- MENU'S	-->
+				
+					<div class="menu" >
+						<div class="Dancing_Script">
+							<a href="#">Ana Sayfa</a>
+							<a href="#">Menü</a>
+							<a href="#">Kitaplık</a>
+							<a href="#">Rezervasyon</a>
+						</div>
+					</div>
+					
+				<!-- buraya bir burger menü düşünüyordum vazgeçtim -->
 			</nav>
+			<h1 class="BUYUKYAZI"> Bizim KAFE'ye Hoş geldiniz... </h1>
 		</header>
+	<!-- ============== GÖVDE - GENİŞ_KISIM (BODY) ============-->
+	
+	<!-- KİTAPLIK - KISMI -->
+		<div class="body-bolum">
+			<div class="kisim">
+			<h2 class="bolum-baslik">KİTAPLIK</h2>
+			
+				<div class="kitaplik-satiri">
+					<!-- Nutuk -->
+					<div class="kitap-karti">
+						<div class="kitap-kapak">
+							<img src="C:\Users\Casper\Desktop\webT-proje\kitaplar\nutuk.jpg">
+						</div>
+						<p class="kitap_adi">M. Kemal ATATÜRK <br> NUTUK </p>
+						<div class="yildizlar">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+					</div>
+					
+					<!-- Da Vinci Şifresi -->
+					<div class="kitap-karti">
+						<div class="kitap-kapak">
+							<img src="C:\Users\Casper\Desktop\webT-proje\kitaplar\da_vinci_code_DB.jpg">
+						</div>
+						<p class="kitap_adi">Dan Brown <br> Da Vinci Şifresi </p>
+						<div class="yildizlar">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+					</div>
+					
+					<!-- Dijital Kale -->
+					<div class="kitap-karti">
+						<div class="kitap-kapak">
+							<img src="C:\Users\Casper\Desktop\webT-proje\kitaplar\dijital_kale_DB.jpg">
+						</div>
+						<p class="kitap_adi">Dan Brown <br> Dijital Kale </p>
+						<div class="yildizlar">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+					</div>
+					
+					<!-- siddhartha -->
+					<div class="kitap-karti">
+						<div class="kitap-kapak">
+							<img src="C:\Users\Casper\Desktop\webT-proje\kitaplar\siddhartha_HH.jpg">
+						</div>
+						<p class="kitap_adi">Hermann Hesse<br> Siddhartha </p>
+						<div class="yildizlar">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+					</div>
+					
+					<!-- Savaş Sanatı -->
+					<div class="kitap-karti">
+						<div class="kitap-kapak">
+							<img src="C:\Users\Casper\Desktop\webT-proje\kitaplar\savas_sanati_ST.jpg">
+						</div>
+						<p class="kitap_adi">Sun Tzu <br> Savaş Sanatı </p>
+						<div class="yildizlar">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+					</div>
+					
+					<!-- Kuyucaklı Yusuf -->
+					<div class="kitap-karti">
+						<div class="kitap-kapak">
+							<img src="C:\Users\Casper\Desktop\webT-proje\kitaplar\kuyucakli_SA.jpg">
+						</div>
+						<p class="kitap_adi">Sabahattin Ali <br> Kuyucaklı Yusuf </p>
+						<div class="yildizlar">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+					</div>
+					
+					<!-- İhanet Noktası -->
+					<div class="kitap-karti">
+						<div class="kitap-kapak">
+							<img src="C:\Users\Casper\Desktop\webT-proje\kitaplar\deception_point_DB.jpg">
+						</div>
+						<p class="kitap_adi">Dan Brown <br> Ihanet Noktası</p>
+						<div class="yildizlar">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+					</div>
+					
+				</div>
+			</div>
+	<!-- MENÜ - KISMI -->
+		<div class="kisim">
+			<h2 class="bolum-baslik">MENÜ</h2>
+			<div class="menu-satir">
+				<div class="menu-karti">
+					<div class="menu-kutu">
+						<img src="C:\Users\Casper\Desktop\webT-proje\pictures\icecekler_2.jpg"
+						alt="İçecekler" title="Çeşit çeşit içecekler seni bekliyor...">
+					</div>
+					<p class="menu-yazisi"><b>İÇECEK <br> ÇEŞİTLERİ</b></p>
+				</div>
+				<div class="menu-karti">
+					<div class="menu-kutu">
+						<img src="C:\Users\Casper\Desktop\webT-proje\pictures\tatlilar.jpg"
+						alt="Tatlılar" title="Tatlıya kim 'hayır' diyebilirki...">
+					</div>
+					<p class="menu-yazisi"><b>TATLI <br> ÇEŞİTLERİ</b></p>
+				</div>
+			</div>
+		</div>
 
+	<!-- REZERVASYON -->
+		<div class="kisim">
+			<h2 class="bolum-baslik">REZERVASYON</h2>
+				<div class="rezerv-satir">
+					<!-- burada kimlerin neden rezerve yapabileceği açıklanır sonra yönlendirme yapılır -->
+		
+				</div>
+		</div>
 	</body>
 
 
@@ -73,14 +155,16 @@ Birden fazla bileşen yan yana dursun istediğim için bu özelliği css ile ver
 baktım üst-bar ile görseli istediğim gibi veremiyorum.
 Görsel için kullandığım img etiketinden vazgeçip
 css ile bir div içerisinde göstermeye karar verdim. Gayet başarılı oldu.
+palet konusunda çok kararsız kaldım. sürekli değiştirdim.
+Üst menüde justify-content: space-between kullandığım için
+logo ikonunu ve Bizim_KAFE yazısını ayrı kutularda bırakınca aralarındaki boşluk dağılımı yazıyı ortaya kaydırıyordu.
+İkisini tek bir .logo-grup kapsayıcısına alıp display: flex ve align-items: center vererek solda yan yana hizaladım.
+artık deneme yapamayacak kadar kod yazdığım için bir css sayfası oluşturup link vermek zorunda kaldım.
 
-renk seçmek için renk çemberine gerek kalmadı.
+renk seçmek için renk çemberine gerek kalmadı. Ama bazı renkleri hala oradan seçiyorum
 Color Hunt diye bir site keşfettim.
-Renkler: (daha sıcak tonlar seçtim.)
-2A1A0E
-D4621A
-F4AE52
-FEF3E2
+Renkler: (henüz netleştirmedim)
 
-şu flex olayını bir tekrar edeceğim. Araştırınca başka şekillerde de kullanmayı planlıyorum
+menü bar kısmındaki elemanlar sadece yan yana dizilecekleri için grid yerine flex kullanmayı uygun buldum.
+css de \ işaretleri html gibi kabul etmez. Daha katıdır. Css bunu ister: /
 -->
