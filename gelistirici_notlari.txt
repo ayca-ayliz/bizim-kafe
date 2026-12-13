@@ -1,0 +1,8 @@
+14/12/2026 - 01:56
+- bilgisayardan github'a aktarılan dosyaların uzantıları yeniden yazılacak.
+- kitaplara "rezerve", "kiralandı" ve "mevcut değil" ifadeleri yerleştirilecek.
+- menü kutularına link verilecek
+- link verilebilmesi için menü sayfası yapılacak. Sayfada liste özellikleri kullanılacak.
+- referans kısmı için: kimlerin neden rezerve yapabileceği sayfada açıklanacak. Sonra da link verilecek
+- link verilebilmesi için referans sayfası yapılacak. Sayfada form özellikleri kullanılacak.
+- en alta bir footer bölümü yapılacak. İletişim bilgileri konum vb yazılacak.
