@@ -1,0 +1,239 @@
+/*-------------------------------------------------------------------------*/
+/*=========================    GÖVDE - ARKAPLAN    ========================*/
+/*-------------------------------------------------------------------------*/
+		
+	body {
+		margin: 0; 							/* Sayfa kenarlarındaki varsayılan boşlukları sıfırlaması için kullandım */
+	}
+/*------------------------------------------*/
+	.arkaplan-gorsel {
+		background-image: url("C:/Users/Casper/Desktop/webT-proje/pictures/head.png");
+		
+		background-size: 100%;				/* orjinal boyutu küçük kalırsa diye bu kodu ekledim */	
+		background-position: center;	
+		width: 100%;						/* görsel genişliği, sayfanın tüm genişliği kadar olsun dedim */
+		height: 800px;	
+		background-repeat: no-repeat;		/* arkaplan artık tekrar etmeyecek */
+		}
+/*------------------------------------------*/
+	.BUYUKYAZI {
+		text-align: center;
+		font-family: "Yeseva_One";
+		color: #F5F5F5;
+		font-size: 60px;
+		padding-top: 200px;
+	}
+		
+/*-------------------------------------------------------------------------*/
+/*============================    YAZITİPLERİ    ==========================*/
+/*-------------------------------------------------------------------------*/
+	
+	/*-------------------- Yeseva_One fontunu tanımladım -------------------*/
+	@font-face {
+	  font-family: "Yeseva_One";
+	  src: url("C:/Users/Casper/Desktop/webT-proje/yazi_tipleri/Yeseva_One/YesevaOne-Regular.ttf") format("truetype");
+	}
+
+	.Yeseva_One {
+	  font-family: "Yeseva_One";
+	}
+
+	/*-------------------- Dancing_Script fontunu tanımladım -------------------*/
+	@font-face {
+	  font-family: "Dancing_Script";
+	  src: url("C:/Users/Casper/Desktop/webT-proje/yazi_tipleri/Dancing_Script/DancingScript-VariableFont_wght.ttf") format("truetype");
+	}
+
+	.Dancing_Script {
+	  font-family: "Dancing_Script";
+	}
+	
+	/*-------------------- Jim_Nightshade fontunu tanımladım -------------------*/
+	@font-face {
+	  font-family: "Jim";
+	  src: url("C:/Users/Casper/Desktop/webT-proje/yazi_tipleri/Jim_Nightshade/JimNightshade-Regular.ttf") format("truetype");
+	}
+
+	.RYE {
+	  font-family: "Jim";
+	}
+	
+	/*-------------------- Playfair_Display fontunu tanımladım -------------------*/
+	@font-face {
+	  font-family: "Play";
+	  src: url("C:/Users/Casper/Desktop/webT-proje/yazi_tipleri/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf") format("truetype");
+	}
+
+	.Play {
+	  font-family: "Play";
+	}
+	
+	
+	/*xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx*/
+	
+	
+	/*--------------------------------------*/
+	/*------------ ÜST-BAR-KISMI -----------*/
+	
+	.ust-bar {
+		background-color: #2A1A0E;
+		border-radius: 0 0 15px 15px;		/* yuvarlatılmış sağ ve sol alt kenarlar */
+		border-bottom: 2px solid #FFF8F0;	/* alttaki çizgi kalınlığı ve rengi belirledim */
+		padding: 5px 75px; 					/* içeriden verilen "dikey","yatay" boşluk değeri*/
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		color: #FFF8F0;
+	}
+	/*--------------------------------------*/
+	/*---------------- LOGO ----------------*/
+	
+	.logo-grup {
+		display: flex;
+		align-items: center;
+		gap: 12px; 							/* ikon ile yazı arasındaki boşluk */
+	}
+	
+	.logo-yazi h1 {							/* BİZİM KAFE */
+		font-size: 35px;
+		color: #fff;
+		transition-duration:0.3s;			/* logo hover geçiş süresi */
+	}
+	
+	.logo-yazi h1:hover { 					/* fare konuma geldiğinde logo buna dönüşecek */
+		color: #C08552;						/* daha burdaki renk değişecek*/
+	}
+	
+	/*--------------------------------------*/
+	/*------- menü buton özellikleri -------*/
+	
+	.menu a {
+		color: #F5F5F5;
+		text-decoration: none;
+		margin-left: 35px;
+		font-weight: bold;
+		font-size: 30px;
+		transition-duration: 0.3s;			/* menü hover geçiş süresi */
+	}
+	
+	.menu a:hover {
+		color: #C08552;
+	}
+	
+	/*xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx*/
+	
+	/*--------------------------------------*/
+	/*-- Body - Geniş - Bölüm özellikleri --*/
+	
+	.body-bolum {
+		background-color: #865439;
+		color: #4B2E2B;
+		width: 90%;
+		margin-top: -120px;
+		margin-left: auto;
+		margin-right: auto;
+		padding: 5px;
+		border-radius: 25px;
+		
+	}
+
+	.bolum-baslik {
+		font-family: "Play";
+		font-size: 45px;
+		margin: 5px 0 10px 0;
+		border-bottom: 1px solid white;
+		padding-bottom: 4px;
+		color: white;
+	}
+	
+	.kisim {
+		background-color: #C08552;
+		width: 95%;
+		margin: 10px auto;
+		padding: 14px 18px;
+		border-radius: 12px;
+	}
+	/*------- KİTAPLIK - KISMI -------*/
+	
+	.kitaplik-satiri {
+		display: flex;
+		gap: 12px;
+		flex-wrap: wrap;
+	}
+	
+	.kitap-karti {
+		position: relative; 			/* içindekiler sayfaya göre değil kitaplık satırına göre ayarlanıyor */
+		border: 2px solid black;		
+		border-radius: 12px;
+		padding: 8px;
+		width: 10%;
+		text-align: center;
+		background-color: #F2EAD3 ;
+		font-family: "Arial";
+	}
+	
+	.kitap-kapak {
+		width: 100%;
+		height: 130px;
+		overflow: hidden;
+		border-radius: 7px;
+	}
+
+	.kitap-kapak img {
+		width: 100%;
+		height: 100%;
+	}
+	
+	.kitap_adi{
+		margin: 6px 0 3px 0;
+		font-size: 14px;
+	
+	}
+	.yildizlar {
+		color: #A55704;
+		margin: 0;
+		font-size:20px;
+	}
+	
+	/*------- MENÜ - KISMI -------*/
+	
+	.menu-satir {
+		display: flex;
+		gap: 16px;
+		margin-top: 10px;
+	}
+
+	.menu-karti {
+		flex: 1;
+		display: flex;
+		align-items: center;
+		gap: 50px;
+		border: 2px solid #4B2E2B;
+		border-radius: 25px;
+		padding: 15px;
+		background-color: #FFF8F0;
+	}
+
+	.menu-kutu {
+		width: 200px;
+		height: 200px;
+		background-color: #C08552;
+		border-radius: 8px;
+		margin-left: 30px;
+	}
+	
+	.menu-kutu img {
+		width: 100%;
+		height: 100%;
+		border: 2px solid black;
+		border-radius: 15px;
+		overflow: hidden;
+		
+	}
+	
+	.menu-yazisi {
+		font-size: 40px;
+		font-family: Jim;
+	}
+	
+	/*------- REZERVASYON - KISMI -------*/
