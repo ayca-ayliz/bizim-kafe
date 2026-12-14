@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Yazarlık atölyesi: açık defter ve dolma kalem -->
+  <rect width="200" height="200" fill="#F3E9DC"/>
+  <!-- defter -->
+  <path d="M100 60 q-35 -14 -70 -4 v100 q35 -10 70 4 z" fill="#FFF8F0" stroke="#4B2E2B" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 60 q35 -14 70 -4 v100 q-35 -10 -70 4 z" fill="#FFF8F0" stroke="#4B2E2B" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="100" y1="60" x2="100" y2="160" stroke="#4B2E2B" stroke-width="4"/>
+  <!-- satırlar -->
+  <g stroke="#C08552" stroke-width="3" stroke-linecap="round">
+    <line x1="42" y1="78" x2="88" y2="82"/>
+    <line x1="42" y1="94" x2="88" y2="98"/>
+    <line x1="42" y1="110" x2="80" y2="113"/>
+    <line x1="42" y1="126" x2="88" y2="130"/>
+    <line x1="112" y1="82" x2="158" y2="78"/>
+    <line x1="112" y1="98" x2="150" y2="95"/>
+  </g>
+  <!-- kalem -->
+  <g transform="rotate(35 140 120)">
+    <rect x="134" y="70" width="14" height="62" rx="4" fill="#4B2E2B"/>
+    <rect x="134" y="84" width="14" height="5" fill="#C08552"/>
+    <path d="M134 132 h14 l-7 20 z" fill="#8C5A3C"/>
+  </g>
+</svg>

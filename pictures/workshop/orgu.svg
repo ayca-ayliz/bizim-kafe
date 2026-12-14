@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Örgü atölyesi: yün yumağı ve şişler -->
+  <rect width="200" height="200" fill="#F3E9DC"/>
+  <!-- şişler -->
+  <line x1="40" y1="40" x2="150" y2="160" stroke="#8C5A3C" stroke-width="6" stroke-linecap="round"/>
+  <line x1="160" y1="40" x2="50" y2="160" stroke="#8C5A3C" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="40" cy="40" r="7" fill="#4B2E2B"/>
+  <circle cx="160" cy="40" r="7" fill="#4B2E2B"/>
+  <!-- yumak -->
+  <circle cx="100" cy="112" r="48" fill="#C08552" stroke="#4B2E2B" stroke-width="4"/>
+  <g fill="none" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round">
+    <path d="M62 85 q40 10 70 50"/>
+    <path d="M56 105 q40 5 66 50"/>
+    <path d="M70 72 q40 15 76 52"/>
+    <path d="M140 92 q-40 10 -60 64"/>
+    <path d="M128 72 q-40 20 -56 76"/>
+  </g>
+  <!-- sarkan ip -->
+  <path d="M138 140 q20 20 0 34 q-14 10 10 18" fill="none" stroke="#C08552" stroke-width="4" stroke-linecap="round"/>
+</svg>

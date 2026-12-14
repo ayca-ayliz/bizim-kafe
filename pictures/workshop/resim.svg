@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Resim atölyesi: boya paleti ve fırça -->
+  <rect width="200" height="200" fill="#F3E9DC"/>
+  <!-- palet -->
+  <path d="M100 35 c45 0 75 28 75 62 c0 22 -18 30 -32 26 c-14 -4 -22 4 -18 16 c5 16 -8 30 -30 30 c-42 0 -70 -30 -70 -66 c0 -38 32 -68 75 -68 z" fill="#FFF8F0" stroke="#4B2E2B" stroke-width="4"/>
+  <circle cx="118" cy="142" r="9" fill="#F3E9DC" stroke="#4B2E2B" stroke-width="3"/>
+  <!-- boya lekeleri -->
+  <circle cx="70" cy="75" r="12" fill="#C08552"/>
+  <circle cx="105" cy="62" r="12" fill="#8C5A3C"/>
+  <circle cx="140" cy="78" r="11" fill="#4B2E2B"/>
+  <circle cx="60" cy="112" r="11" fill="#A9B388"/>
+  <circle cx="82" cy="142" r="10" fill="#9B4A3C"/>
+  <!-- fırça -->
+  <g transform="rotate(40 150 150)">
+    <rect x="144" y="95" width="12" height="70" rx="5" fill="#8C5A3C"/>
+    <rect x="143" y="160" width="14" height="12" fill="#4B2E2B"/>
+    <path d="M143 172 h14 l-3 18 q-4 6 -8 0 z" fill="#C08552"/>
+  </g>
+</svg>
