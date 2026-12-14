@@ -1,0 +1,159 @@
+<html>
+	<head>
+		<title> Bizim Kafe'ye Hoşgeldiniz... </title>
+		<meta charset="UTF-8">
+		<meta name="author" content="Ayça Ayliz TURBİL">
+		<meta name="description" content="Web Tasarım Bizim KAFE Projem...">
+		<link rel="stylesheet" href="C:\Users\Casper\Desktop\webT-proje\cssler.css">
+	</head>
+		
+	<body>
+	<!-- =============== ÜST-BAR-KISMI (header) ===============-->
+			<a name="ana"></a>
+			<nav class="ust-bar">
+				<!-- LOGO -->
+				<div class="logo-grup">
+					<div class="logo-ikon">
+						<img src="C:\Users\Casper\Desktop\webT-proje\pictures\logo-bk.png" width="60" height="70" alt="Bizim KAFE logosu">
+					</div>
+					<div class="logo-yazi">
+						<h1 class="Yeseva_One" title="tıklanmıyor kandırdım :)"> Bizim KAFE </h1>
+					</div>
+				</div>
+				
+				<!-- MENU'S	-->
+				<div class="menu" >
+					<div class="Dancing_Script">
+						<a href="index.html">Ana Sayfa</a>
+						<a href="index.html">Kitaplık</a>
+						<a href="index.html">Menü</a>
+						<a href="#rezv">Rezervasyon</a>
+					</div>
+				</div>
+					
+				<!-- buraya bir burger menü düşünüyordum vazgeçtim -->
+			</nav>
+		
+		<div class="rezervasyon-kisim">
+
+			<div class="tablo-kutu">
+				<table border="2" bordercolor="#ded5c9" bgcolor="#f3e9dc" cellpadding="10" cellspacing="7"
+				style="border-radius: 10px;">
+					<caption align="bottom"><b> Pazar günleri etkinlik hizmeti verilmemektedir. </b></caption>
+						<thead>
+							
+							<tr align="center" bgcolor="#FFF8F0">
+								<th colspan="7"> REVİZE MÜSAİTLİK PLANLAYICI ( ARALIK )</th>
+							</tr>
+							<tr align="center" bgcolor="#FFF8F0">
+								<th>Pazartesi</th>
+								<th>Salı</th>
+								<th>Çarşamba</th>
+								<th>Perşembe</th>
+								<th>Cuma</th>
+								<th>Cumartesi</th>
+								<th>Pazar</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr align="center" bgcolor="#FFF8F0">
+								<td> </td>
+								<td colspan="2" bgcolor="lightblue"> X topluluğu</td>
+								<td> 3 </td>
+								<td> 4 </td>
+								<td> 5 </td>
+								<td bgcolor="red"> 6 </td>
+							</tr>
+							<tr align="center" bgcolor="#FFF8F0">
+								<td> 7 </td>
+								<td> 8 </td>
+								<td> 9 </td>
+								<td> 10 </td>
+								<td bgcolor="lightgreen"> T workshop </td>
+								<td> 12 </td>
+								<td bgcolor="red"> 13 </td>
+							</tr>
+							<tr align="center" bgcolor="#FFF8F0">
+								<td> 14 </td>
+								<td> 15 </td>
+								<td colspan="2" bgcolor="lightpink"> Y Şirket toplantı</td>
+								<td> 18 </td>
+								<td> 19 </td>
+								<td bgcolor="red"> 20 </td>
+							</tr>
+							<tr align="center" bgcolor="#FFF8F0">
+								<td> 21 </td>
+								<td colspan="2" bgcolor="lightyellow"> Z Çalışma Grubu</td>
+								<td> 24 </td>
+								<td> 25 </td>
+								<td bgcolor="lightgreen"> T workshop </td>
+								<td bgcolor="red"> 27 </td>
+							</tr>
+							<tr align="center" bgcolor="#FFF8F0">
+								<td> 28 </td>
+								<td> 29 </td>
+								<td> 30 </td>
+								<td> 31 </td>
+								<td>   </td>
+								<td>   </td>
+								<td bgcolor="red">   </td>
+							</tr>
+						</tbody>
+				</table>
+			</div>
+
+			<div class="form-kutu">
+			<h2> REVİZE FORMU: </h2>
+			<FORM method=post action="mailto:aycaaylizt@gmail.com" >
+				<fieldset style="background-color: #F3E9DC; font-size: 20px;">
+					<legend>Lütfen Bilgilerinizi Eksiksiz Doldurunuz..</legend>
+					<p>İsim:<INPUT Type="text" name="ad" size="20" maxlength="15" required></p>
+					<p>Soyisim: <INPUT Type="text" name="sd" size="20" maxlength="10" required></p>
+					<p>Telefon numarası:<INPUT Type="text" name="tel" size="20" maxlength="13" required></p>
+					<p>Mail adresi:<INPUT Type="text" name="mail" size="20" maxlength="15" required></p>
+					<p>Topluluk/Grup/Şirket adı(varsa):<INPUT Type="text" name="grup" size="20" maxlength="50"></p>
+					
+					(öğrenci/öğretmen iseniz) Okulunuz:
+					<select name="okul">
+						<option selected>Yaşar Üniversitesi</option>
+						<option>Ege Üniversitesi</option>
+						<option>Dokuz Eylül Üniversitesi</option>
+						<option>Ekonomi Üniversitesi</option>
+						<option>İYTE</option>
+						<option>Bakırçay Üniversitesi</option>
+						<option>Demokrasi Üniversitesi</option>
+						<option>Aydın Üniversitesi</option>
+						<option>Katip Çelebi Üniversitesi</option>
+						<option>Diğer...</option>
+					</select>
+					
+					<br><br>
+					
+					Rezerve Seçeneğiniz:
+					<INPUT Type="radio" name="secim" value="tumgun">Tüm gün
+					<INPUT Type="radio" name="secim" value="saataralik">Belirli bir saat aralığı
+					
+					<p>Rezerve Tarihinizi Seçiniz:  <INPUT Type="datetime-local" name="tarih"></p>
+					
+					<p>İstek / Talep</p>
+					<textarea name="not" cols="70" rows="5"></textarea>
+					
+					<br>
+					<br>
+					
+					<INPUT Type="submit" value="Yolla Gitsin">
+					<INPUT Type="reset" value="Sil Süpür">
+				</fieldset>
+			
+			</FORM>
+			</div>
+
+		</div>
+		
+		
+		
+		
+		
+		
+	</body>
+</html>
