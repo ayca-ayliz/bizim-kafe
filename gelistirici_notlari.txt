@@ -6,3 +6,11 @@
 - referans kısmı için: kimlerin neden rezerve yapabileceği sayfada açıklanacak. Sonra da link verilecek
 - link verilebilmesi için referans sayfası yapılacak. Sayfada form özellikleri kullanılacak.
 - en alta bir footer bölümü yapılacak. İletişim bilgileri konum vb yazılacak.
+
+15/12/2023 - 02:03
+- bilgisayardan github'a aktarılan dosyaların uzantıları yeniden yazılacak.
+- kitaplara "rezerve", "kiralandı" ve "mevcut değil" ifadeleri yerleştirilecek.
+- menü için listeler konusu tekrar edilecek
+- kitaplara tıklanabilir bir çözüm bulunacak
+- telefon numarası için ınput type farklı mıydı kontrol et.
+-rezervasyon yönlendirme bölümüne 15 farklı görsel bulunacak.
