@@ -1,13 +1,26 @@
 /*-------------------------------------------------------------------------*/
+/*==========================    RENK PALETİM    ===========================*/
+/*-------------------------------------------------------------------------*/
+/*
+	Krem     : #FFF8F0  -> kartlar, form kutuları
+	Latte    : #F3E9DC  -> sayfa arka planı, bölüm kutuları
+	Espresso : #4B2E2B  -> header, footer, başlıklar, yazılar
+	Kahve    : #8C5A3C  -> kenarlıklar, ikincil yazılar
+	Karamel  : #C08552  -> vurgu: hover, yıldızlar, butonlar
+*/
+
+/*-------------------------------------------------------------------------*/
 /*=========================    GÖVDE - ARKAPLAN    ========================*/
 /*-------------------------------------------------------------------------*/
-		
+
 	body {
 		margin: 0; 							/* Sayfa kenarlarındaki varsayılan boşlukları sıfırlaması için kullandım */
+		background-color: #F3E9DC;
+		color: #4B2E2B;
 	}
 /*------------------------------------------*/
 	.arkaplan-gorsel {
-		background-image: url("C:/Users/Casper/Desktop/webT-proje/pictures/head.png");
+		background-image: url("C:/Users/Casper/Desktop/webT-proje/pictures/bizimkafebg.png");
 		
 		background-size: 100%;				/* orjinal boyutu küçük kalırsa diye bu kodu ekledim */	
 		background-position: center;	
@@ -15,15 +28,7 @@
 		height: 800px;	
 		background-repeat: no-repeat;		/* arkaplan artık tekrar etmeyecek */
 		}
-/*------------------------------------------*/
-	.BUYUKYAZI {
-		text-align: center;
-		font-family: "Yeseva_One";
-		color: #F5F5F5;
-		font-size: 60px;
-		padding-top: 200px;
-	}
-		
+
 /*-------------------------------------------------------------------------*/
 /*============================    YAZITİPLERİ    ==========================*/
 /*-------------------------------------------------------------------------*/
@@ -76,9 +81,9 @@
 	/*------------ ÜST-BAR-KISMI -----------*/
 	
 	.ust-bar {
-		background-color: #2A1A0E;
+		background-color: #4B2E2B;
 		border-radius: 0 0 15px 15px;		/* yuvarlatılmış sağ ve sol alt kenarlar */
-		border-bottom: 2px solid #FFF8F0;	/* alttaki çizgi kalınlığı ve rengi belirledim */
+		border-bottom: 2px solid #C08552;	/* alttaki çizgi kalınlığı ve rengi belirledim */
 		padding: 5px 75px; 					/* içeriden verilen "dikey","yatay" boşluk değeri*/
 		display: flex;
 		justify-content: space-between;
@@ -96,19 +101,19 @@
 	
 	.logo-yazi h1 {							/* BİZİM KAFE */
 		font-size: 35px;
-		color: #fff;
+		color: #FFF8F0;
 		transition-duration:0.3s;			/* logo hover geçiş süresi */
 	}
 	
 	.logo-yazi h1:hover { 					/* fare konuma geldiğinde logo buna dönüşecek */
-		color: #C08552;						/* daha burdaki renk değişecek*/
+		color: #C08552;
 	}
 	
 	/*--------------------------------------*/
 	/*------- menü buton özellikleri -------*/
 	
 	.menu a {
-		color: #F5F5F5;
+		color: #FFF8F0;
 		text-decoration: none;
 		margin-left: 35px;
 		font-weight: bold;
@@ -126,7 +131,7 @@
 	/*-- Body - Geniş - Bölüm özellikleri --*/
 	
 	.body-bolum {
-		background-color: #865439;
+		background-color: #C08552;
 		color: #4B2E2B;
 		width: 90%;
 		margin-top: -120px;
@@ -134,20 +139,20 @@
 		margin-right: auto;
 		padding: 5px;
 		border-radius: 25px;
-		
+
 	}
 
 	.bolum-baslik {
 		font-family: "Play";
 		font-size: 45px;
-		margin: 5px 0 10px 0;
-		border-bottom: 1px solid white;
+		margin: 5px 10px 30px 10px;
+		border-bottom: 2px solid #C08552;
 		padding-bottom: 4px;
-		color: white;
+		color: #4B2E2B;
 	}
-	
+
 	.kisim {
-		background-color: #C08552;
+		background-color: #F3E9DC;
 		width: 95%;
 		margin: 10px auto;
 		padding: 14px 18px;
@@ -163,13 +168,20 @@
 	
 	.kitap-karti {
 		position: relative; 			/* içindekiler sayfaya göre değil kitaplık satırına göre ayarlanıyor */
-		border: 2px solid black;		
+		border: 2px solid #8C5A3C;
 		border-radius: 12px;
-		padding: 8px;
+		padding: 10px;
 		width: 10%;
+		height: 20%;
 		text-align: center;
-		background-color: #F2EAD3 ;
+		background-color: #FFF8F0;
 		font-family: "Arial";
+		transition-duration: 0.3s;		/* hover geçiş süresi */
+	}
+	
+	.kitap-karti:hover {				/* ":hover" sınıf adına bitişik yazılmalı, arada boşluk olursa kartın içindeki elemanlara uygulanır */
+		border-color: #00105B;
+		background-color: #AB886D;
 	}
 	
 	.kitap-kapak {
@@ -190,7 +202,7 @@
 	
 	}
 	.yildizlar {
-		color: #A55704;
+		color: #C08552;
 		margin: 0;
 		font-size:20px;
 	}
@@ -208,7 +220,7 @@
 		display: flex;
 		align-items: center;
 		gap: 50px;
-		border: 2px solid #4B2E2B;
+		border: 2px solid #8C5A3C;
 		border-radius: 25px;
 		padding: 15px;
 		background-color: #FFF8F0;
@@ -225,7 +237,7 @@
 	.menu-kutu img {
 		width: 100%;
 		height: 100%;
-		border: 2px solid black;
+		border: 2px solid #8C5A3C;
 		border-radius: 15px;
 		overflow: hidden;
 		
@@ -237,3 +249,139 @@
 	}
 	
 	/*------- REZERVASYON - KISMI -------*/
+	
+	.rezerve-karti {
+		background-color: #FFF8F0;
+		padding: 25px;
+		border-radius: 25px;
+		border: 2px solid #8C5A3C;
+	}
+	
+	.rezerve-baslik {
+		font-size: 30px;
+		color: #8C5A3C;
+		padding-left: 30px;
+	}
+	
+	.rezerve-yazi {
+		font-size: 20px;
+		color: #4B2E2B;
+	}
+
+	.rezerve-satir {
+		display: flex;
+		align-items: center;				/* yazı ve görseller dikeyde ortalansın */
+		gap: 25px;							/* yazı ile görseller arasındaki boşluk */
+		margin-bottom: 15px;
+	}
+
+	.rezerve-metin {
+		width: 35%;							/* yazı geniş bir alan kaplasın */
+		margin: 0;
+		padding-bottom: 12px;				/* yazı ile alt çizgi arasında boşluk */
+		margin-left:30px;
+	}
+
+	.rezerve-gorseller {
+		display: flex;
+		gap: 15px;				/* görsellerin kendi aralarındaki boşluk değeri */
+		margin-left: 30px;		/* görselleri toptan soldan boşluk vermek */
+	}
+
+	.rezerve-gorseller img {
+		width: 140px;
+		height: 140px;
+		border: 3px solid #C08552;
+		border-radius: 12px;
+	}
+	
+	.son-satir a {
+		font-size: 20px;
+		text-decoration: none;			/* alt çizgiyi kaldırdım */
+		transition-duration: 0.3s;		/* geçiş süresi */
+		margin-left: 60px;
+	}
+	
+	.son-satir a:hover {
+		color: #4B2E2B;
+	}
+	
+	/*-------------------------------------------------------------------------*/
+	/*==============================    FOOTER    =============================*/
+	/*-------------------------------------------------------------------------*/
+	/* Çizimdeki gibi: tam genişlikte bir alt bant. Karamel ana kartın alt kısmı
+	   bu bandın üstüne biniyor (üstte hero görseline bindiği gibi). */
+
+	.body-bolum {
+		position: relative;
+	}
+
+	.alt-bar {
+		background-color: #4B2E2B;
+		color: #FFF8F0;
+		margin-top: -100px;					
+		padding: 140px 75px 15px 75px;		
+		border-top: 2px solid #C08552;
+	}
+
+	.footer-satir {
+		display: flex;
+		justify-content: center;			/* 3 sütun ortada toplansın dedim*/
+		gap: 180px;							/* sütunlar arasındaki boşluk */
+	}
+
+	.footer-sutun {
+		font-family: "Arial";
+		font-size: 20px;
+		line-height: 1.8;					/* satırlar arası boşluk */
+	}
+
+	.footer-baslik {
+		font-family: "Play";
+		font-size: 27px;
+		color: #C08552;
+		margin: 0 0 10px 0;
+	}
+
+	.footer-sutun a {
+		color: #FFF8F0;
+		text-decoration: none;
+		transition-duration: 0.3s;
+	}
+
+	.footer-sutun a:hover {
+		color: #C08552;
+	}
+
+	.telif {
+		text-align: center;
+		font-size: 17px;
+		border-top: 1px solid #8C5A3C;		/* sütunlarla telif satırı arasındaki ince çizgi */
+		padding-top: 10px;
+		margin-top: 25px;
+	}
+
+	/*-------------------------------------------------------------------------*/
+	/*========================    REZERVASYON HTML    =========================*/
+	/*-------------------------------------------------------------------------*/
+	
+	.rezervasyon-kisim {
+		background-color: #FFF8F0;
+		color: #4B2E2B;
+		width: 95%;
+		margin-top: 60px;
+		margin-left: auto;
+		margin-right: auto;
+		padding: 25px;
+		border-radius: 25px;
+		display: flex;						/* tablo ve form artık yan yana */
+		gap: 20px;
+	}
+
+	.tablo-kutu {
+		width: 50%;							/* sayfanın yarısı tablo olsun*/
+	}
+
+	.form-kutu {
+		width: 50%;							/* diğer yarısı form olsun*/
+	}
