@@ -509,4 +509,81 @@
 		background-color: #FFF8F0;
 		color: #C08552;
 	}
-	
+	/*-------------------------------------------------------------------------*/
+	/*==============    TELEFON GÖRÜNÜMÜ  - Claude Yardımı  ===================*/
+	/*-------------------------------------------------------------------------*/
+	/* Buradaki kurallar sadece ekran 800px'den darsa çalışır.
+	   Bilgisayar görünümü değişmez. Bu blok dosyanın EN ALTINDA kalmalı. */
+
+	@media (max-width: 800px) {
+
+		/*------- ÜST BAR -------*/
+		.ust-bar {
+			flex-wrap: wrap;				/* sığmayan kısım alt satıra geçsin */
+			justify-content: center;
+			padding: 10px;
+		}
+		.logo-yazi h1 { font-size: 28px; margin: 5px 0; }
+		.menu { text-align: center; }
+		.menu a { font-size: 22px; margin: 0 7px; }
+		.BUTON { margin: 5px; }
+		.yukleme { font-size: 20px; text-align: center; }
+		.yukleme-cubuk { width: 250px; }
+
+		/*------- ANA SAYFA -------*/
+		.arkaplan-gorsel {
+			height: auto;
+			padding-bottom: 56%;			/* resmin yüksekliği genişliğinin %56'sı */
+			background-position: bottom;
+		}
+		.body-bolum { width: auto; margin: 10px; padding: 5px; }
+		.kisim { width: auto; margin: 8px; padding: 12px; }
+		.bolum-baslik { font-size: 32px; }
+
+		.kitaplik-satiri { justify-content: center; }
+		.kitap-karti { width: 36%; height: auto; }	/* yan yana 2 kitap */
+
+		/* bilgisayarda yan yana duranlar telefonda alt alta gelsin */
+		.menu-satir, .rezerve-satir, .footer-satir,
+		.rezervasyon-kisim, .kitaplik-kisim, .menu-kisim .menu-kutu {
+			display: block;
+		}
+
+		.menu-karti { gap: 15px; margin-bottom: 12px; padding: 10px; }
+		.menu-karti .menu-kutu { width: 120px; height: 120px; margin-left: 0; }
+		.menu-yazisi { font-size: 30px; }
+
+		.rezerve-karti { padding: 12px; }
+		.rezerve-metin { width: auto; margin-left: 0; }
+		.rezerve-baslik { font-size: 26px; padding-left: 0; }
+		.rezerve-yazi { margin-left: 0; }
+		.rezerve-gorseller {
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 10px;
+			margin-left: 0;
+		}
+		.rezerve-gorseller img { width: 90px; height: 90px; }
+		.son-satir a { font-size: 20px; margin-left: 0; }
+
+		/*------- FOOTER -------*/
+		.alt-bar { margin-top: 20px; padding: 20px; }
+		.footer-sutun { text-align: center; margin-bottom: 20px; }
+
+		/*------- REZERVASYON VE KİTAPLIK SAYFALARI -------*/
+		.rezervasyon-kisim, .kitaplik-kisim {
+			width: auto;
+			margin: 20px 10px;
+			padding: 12px;
+		}
+		.tablo-kutu, .form-kutu {
+			width: 100%;
+			overflow-x: auto;				/* geniş tablo parmakla yana kaydırılır */
+		}
+		.form-kutu textarea { width: 95%; }
+
+		/*------- MENÜ SAYFASI -------*/
+		.menu-kisim { width: auto; margin: 20px 10px; }
+		.menu-kisim .menu-kutu { padding: 15px; }
+		.menu-kisim .menu-kutu div { margin-top: 15px; padding: 15px; }
+	}
