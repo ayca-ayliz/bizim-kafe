@@ -4,12 +4,36 @@
 		<meta charset="UTF-8">
 		<meta name="author" content="Ayça Ayliz TURBİL">
 		<meta name="description" content="Web Tasarım Bizim KAFE Projem...">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<link rel="stylesheet" href="C:\Users\Casper\Desktop\webT-proje\cssler.css">
 	</head>
 	<body>
+		<nav class="ust-bar">
+			<!-- LOGO -->
+			<div class="logo-grup">
+				<div class="logo-ikon">
+					<img src="C:\Users\Casper\Desktop\webT-proje\pictures\logo-bk.png" width="60" height="70" alt="Bizim KAFE logosu">
+				</div>
+				<div class="logo-yazi">
+					<h1 class="Yeseva_One" title="tıklanmıyor kandırdım :)"> Bizim KAFE </h1>
+				</div>
+			</div>
+			
+			<div class="BUTON" >
+				<button type="button" onclick="alert('İşte! Anahtarı buldun. ⚿ ')"> hey! </button>
+			</div>
+			
+			<!-- GERİ	-->
+			<div class="menu" >
+				<div class="Dancing_Script">
+					<a href="index.html"> &#129128; Geri</a>
+				</div>
+			</div>
+		</nav>
+	<!--------------------------------------------------------------------------->
 			<!-- KEŞFET -->
 				<div class="kisim">
-					<a name="explore"><h2 class="kesfet"> KEŞFET </h2></a>
+					<a name="explore"><h2 class="kesfet"> PALET </h2></a>
 					<div class="kesfet-karti">
 						<p>Sayfa Renkleri:</p>
 						<p>Krem: <input type="color" name="renkler" value="#FFF8F0"></p>
@@ -20,11 +44,100 @@
 					</div>
 				</div>
 			<!-- Bileşenler -->
+			<div class="kisim">
+					<h2 class="kesfet"> BİLEŞENLER </h2>
+					<div class="bilesen-karti">
+						<p>Bilesenler:</p>
+						<p>Ok işaretleri (sağ):&#129094; </p>
+						<p>Ok işaretleri (sol): &#129128; </p>
+						<p>Ok işaretleri (sol): &#129092; </p>
+						<p>Yıldız: &#9733; </p>
+						<p>Kahve Emoji:&#127861; </p>
+						<p>Copyright:&#169; </p>
+					</div>
+				</div>
 			<!-- belki semboller falan eklenebilir ya da bağlantılar -->
-	
+				<div class="kisim">
+					<div class="kesfet-karti">
+						<h2 class="kesfet"> Neler Yaptım? Hatalar & Çözümleri... </h2>
+							<ol type="1">
+								<li>
+								<p style="font-size: 20px;">
+									İlk etapta renk paletine karar vermek çok zordu ancak bir web sitesi sorunuma çare oldu.<br>
+									Örnek Renk Paleti Sitesi:  <a href="https://colorhunt.co/"> colorhunt </a><br>
+									Bazen de özel renkler bulmak ve kodlarını almak gerekiyordu. Bu yüzden renk çemberi sitelerini kullandım.<br>
+									Canva Renk Çemberi : <a href="https://www.canva.com/colors/color-wheel/"> Renk Çemberi Canva</a> Html Color Codes Renk Çemberi: <a href="https://htmlcolorcodes.com/color-wheel/"> Html Color Codes </a>
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Bazen css tarafındaki link verme kısmında hata aldım.<br>
+									Yol doğru olmasına rağmen aynı sorun baş gösterdi.<br>
+									böylece css de uzantıları "\" değil "/" bu şekilde yazmam gerektiğini öğrendim.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Kitapların resimlerinin margin değerlerini değiştirdiğimde yerinde bir boşluk kalıyordu.<br>
+									anladım ki değiştirmem gereken değer, img etiketi içerisinde değil, resmin yer aldığı div içerisindeydi.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Projenin github içerisindeki ve bilgisayar(local) içerisindeki link bağlantıları farklıydı.
+									Bu yüzden verilen her link için yolu yeniden düzenlemem gerekti.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Form işlemleri kısmında radiobuttonlarda yaşadığım sorun her ikisinin de seçilebiliyor ama seçimlerin kaldırılamıyor oluşuydu.<br>
+									meğersem her iki seçeneğin de "name=" değerini aynı yapmak gerekiyormuş.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Üst menüde justify-content: space-between kullandığım için logo ikonunu ve Bizim_KAFE yazısını ayrı kutularda bırakınca <br>
+									aralarındaki boşluk dağılımı yazıyı ortaya kaydırıyordu.<br>
+									İkisini tek bir ".logo-grup" kapsayıcısına alıp, "display: flex ve align-items: center" vererek solda yan yana hizaladım.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Baktım üst-bar ve görseli istediğim gibi konumlandıramıyorum.<br>
+									Bende görsel için kullandığım img etiketinden vazgeçip<br>
+									css ile bir div içerisinde göstermeye karar verdim. Gayet başarılı oldu.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Tarayıcı bazı sembolleri "kahve ikonu","sosyal medya ikonları" vb. tam olarak göstermediği için<br>
+									ikonları kullanmamaya karar verdim.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Yapay zekadan yardım alırken karşıma "göreli yol" tanımı çıktı. "dosyanın yerini 'şu an bulunduğum klasöre göre' tarif eden yol."<br>
+									Biraz araştırınca bu yolun daha iyi olduğunu öğrendim. Çünkü bu projenin taslağını her ne kadar localde çalışsam da github'a yükleyeceğim.<br>
+									Projedeki tüm uzantıları, yolları vb. göreli yollara çeviriyorum.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Formlardaki Butonlar gözüme küçük ve sadece göründüğünden değiştirmek istedim. Ancak bunu html etiketleriyle yapamıyorum.<br>
+									bu yüzden css'e başvurdum.
+								</p>
+								</li>
+								<li>
+								<p style="font-size: 20px;">
+									Elbette Java Script kullanabilirdim ama button onaclick olayını pekiştirmek istedim. Bu noktada karşılaştığım hata:<br>
+									tırnak koymayınca JavaScript bir kelimeyi yazı değil, değişken adı sandı. Öyle bir değişken olmadığı için hata verip duruyordu.
+								</p>
+								</li>
+					</div>
+				</div>
 	
 	
 	</body>
-
+	
 
 </html>
