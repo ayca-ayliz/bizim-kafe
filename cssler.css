@@ -20,7 +20,7 @@
 	}
 /*------------------------------------------*/
 	.arkaplan-gorsel {
-		background-image: url("C:/Users/Casper/Desktop/webT-proje/pictures/bizimkafebg.png");
+		background-image: url("pictures/bizimkafebg.png");
 		
 		background-size: 100%;				/* orjinal boyutu küçük kalırsa diye bu kodu ekledim */	
 		background-position: center;	
@@ -36,7 +36,7 @@
 	/*-------------------- Yeseva_One fontunu tanımladım -------------------*/
 	@font-face {
 	  font-family: "Yeseva_One";
-	  src: url("C:/Users/Casper/Desktop/webT-proje/yazi_tipleri/Yeseva_One/YesevaOne-Regular.ttf") format("truetype");
+	  src: url("yazi_tipleri/Yeseva_One/YesevaOne-Regular.ttf") format("truetype");
 	}
 
 	.Yeseva_One {
@@ -46,7 +46,7 @@
 	/*-------------------- Dancing_Script fontunu tanımladım -------------------*/
 	@font-face {
 	  font-family: "Dancing_Script";
-	  src: url("C:/Users/Casper/Desktop/webT-proje/yazi_tipleri/Dancing_Script/DancingScript-VariableFont_wght.ttf") format("truetype");
+	  src: url("yazi_tipleri/Dancing_Script/DancingScript-VariableFont_wght.ttf") format("truetype");
 	}
 
 	.Dancing_Script {
@@ -56,7 +56,7 @@
 	/*-------------------- Jim_Nightshade fontunu tanımladım -------------------*/
 	@font-face {
 	  font-family: "Jim";
-	  src: url("C:/Users/Casper/Desktop/webT-proje/yazi_tipleri/Jim_Nightshade/JimNightshade-Regular.ttf") format("truetype");
+	  src: url("yazi_tipleri/Jim_Nightshade/JimNightshade-Regular.ttf") format("truetype");
 	}
 
 	.RYE {
@@ -66,7 +66,7 @@
 	/*-------------------- Playfair_Display fontunu tanımladım -------------------*/
 	@font-face {
 	  font-family: "Play";
-	  src: url("C:/Users/Casper/Desktop/webT-proje/yazi_tipleri/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf") format("truetype");
+	  src: url("yazi_tipleri/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf") format("truetype");
 	}
 
 	.Play {
@@ -124,6 +124,7 @@
 	.menu a:hover {
 		color: #C08552;
 	}
+	
 	
 	/*xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx*/
 	
@@ -244,10 +245,18 @@
 	}
 	
 	.menu-yazisi {
-		font-size: 40px;
+		font-size: 50px;
 		font-family: Jim;
+		color: #4b2e2b;
+		transition-duration: 0.3s;
 	}
-	
+	.menu-karti a {
+		text-decoration: none;				/* a etiketi menu-yazisi'nin dışında, menu-karti'nın içinde */
+	}
+
+	.menu-yazisi:hover {
+		color: #c08552;
+	}
 	/*------- REZERVASYON - KISMI -------*/
 	
 	.rezerve-karti {
@@ -296,13 +305,16 @@
 	}
 	
 	.son-satir a {
-		font-size: 20px;
+		font-size: 27px;
 		text-decoration: none;			/* alt çizgiyi kaldırdım */
 		transition-duration: 0.3s;		/* geçiş süresi */
-		margin-left: 60px;
+		margin-left: 15px;
+		font-family: "Play";
+		color: #C08552;
 	}
 	
 	.son-satir a:hover {
+		
 		color: #4B2E2B;
 	}
 	
@@ -351,6 +363,7 @@
 
 	.footer-sutun a:hover {
 		color: #C08552;
+		background-color: #fff8f0;
 	}
 
 	.telif {
@@ -385,3 +398,115 @@
 	.form-kutu {
 		width: 50%;							/* diğer yarısı form olsun*/
 	}
+
+	/*-------------------------------------------------------------------------*/
+	/*==========================    KİTAPLIK HTML    ==========================*/
+	/*-------------------------------------------------------------------------*/
+	/* Rezervasyon sayfasıyla aynı düzen. İçindeki .tablo-kutu ve .form-kutu
+	   yukarıdaki REZERVASYON HTML bloğundan geliyor. */
+
+	.kitaplik-kisim {
+		background-color: #FFF8F0;
+		color: #4B2E2B;
+		width: 95%;
+		margin: 60px auto;					/* sayfanın ortasında dursun */
+		padding: 25px;
+		border-radius: 25px;
+		display: flex;						/* tablo solda, kiralama formu sağda */
+		gap: 20px;
+	}
+
+	/*-------------------------------------------------------------------------*/
+	/*============================    MENÜ HTML    ============================*/
+	/*-------------------------------------------------------------------------*/
+	/* Başına .menu-kisim yazdım: ana sayfadaki .menu-kutu (resim kutusu) etkilenmesin */
+
+	.menu-kisim {
+		width: 90%;
+		margin: 60px auto;					/* sayfanın ortasında dursun */
+	}
+
+	.menu-kisim .menu-kutu {
+		width: auto;						/* ana sayfadaki 200px ölçüleri burada geçersiz olsun */
+		height: auto;
+		margin: 0;
+		padding: 30px;
+		background-color: #C08552;
+		border-radius: 25px;
+		display: flex;						/* içecekler solda, tatlılar sağda */
+		flex-wrap: wrap;					/* MENÜ başlığı üst satırda tek başına kalsın */
+		gap: 25px;
+	}
+	
+	.yukleme {
+		font-family: Dancing_Script;
+		font-size: 30px;
+		color: FFF8F0;
+
+	}
+	
+	.menu-kisim h1 {
+		width: 100%;						/* bütün satırı kaplar, kutular alt satıra geçer */
+		margin: 0;
+		text-align: center;
+		font-family: "Play";
+		font-size: 45px;
+		color: #FFF8F0;
+	}
+
+	.menu-kutu div {
+		flex: 1;							/* iki kutu eşit genişlikte */
+		background-color: #FFF8F0;
+		border: 2px solid #8C5A3C;
+		border-radius: 25px;
+		padding: 25px 35px;
+	}
+
+	.menu-kisim h2 {
+		margin: 0 0 20px 0;
+		padding-bottom: 10px;
+		border-bottom: 2px solid #C08552;
+		font-family: "Play";
+		font-size: 30px;
+		color: #4b2e2b;
+	}
+
+	.menu-kisim ul {
+		margin: 0;
+		padding-left: 25px;					/* Listelerin girintileri */
+	}
+	.stil-liste-baslik {
+		font-size: 35px;
+		color: #8C5A3C;
+		font-family: "Jim";
+	}
+
+	.stil-liste-altbaslik {
+		font-size: 20px;
+		color: #8C5A3C;
+		font-family: "Yeseva_One";
+	}
+	/*-------------------------------------------------------------------------*/
+	/*============================    KESFET HTML    ==========================*/
+	/*-------------------------------------------------------------------------*/
+	
+	.BUTON {
+		margin-left: auto;					/* soldaki bütün boşluğu alır, butonu Geri'nin yanına iter */
+	}
+
+	.BUTON button {							/* renk kutuya değil, butonun kendisine veriliyor */
+		background-color: #4B2E2B;
+		color: #FFF8F0;
+		font-family: "Dancing_Script";
+		font-size: 24px;
+		font-weight: bold;
+		padding: 0 10px;
+		border-radius: 15px;
+		transition-duration: 0.3s;
+	}
+
+	.BUTON button:hover {					/* üzerine gelince renkler yer değiştirir */
+		background-color: #FFF8F0;
+		color: #C08552;
+	}
+	
